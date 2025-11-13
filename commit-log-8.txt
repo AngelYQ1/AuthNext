@@ -1,0 +1,4 @@
+Commit 8: feat: Implementar validacion de campos de entrada
+Fecha: 11/13/2025 09:54:43
+---
+
