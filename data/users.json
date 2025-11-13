@@ -1,0 +1,23 @@
+[
+  {
+    "id": "105785132282169367229",
+    "name": "Angel Sebastian Yucra Quispe",
+    "email": "angel.yucra.q@tecsup.edu.pe",
+    "image": "https://lh3.googleusercontent.com/a/ACg8ocKRGbw01C8jVPFp4pC_BqMZztZwmnEKE5AROKy8nWMRKBNCxg=s96-c",
+    "role": "user"
+  },
+  {
+    "id": "188073567",
+    "name": "Angel Yucra",
+    "email": "shhh.silencio02@gmail.com ",
+    "image": "https://avatars.githubusercontent.com/u/188073567?v=4",
+    "role": "user"
+  },
+  {
+    "id": "188073567",
+    "name": "Angel Yucra",
+    "email": "angelyucra43@gmail.com",
+    "image": "https://avatars.githubusercontent.com/u/188073567?v=4",
+    "role": "admin"
+  }
+]
