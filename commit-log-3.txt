@@ -1,0 +1,4 @@
+Commit 3: feat: Implementar proveedor de Google OAuth
+Fecha: 11/13/2025 09:54:42
+---
+
