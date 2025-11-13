@@ -1,0 +1,4 @@
+Commit 4: feat: Implementar proveedor de GitHub OAuth
+Fecha: 11/13/2025 09:54:42
+---
+
