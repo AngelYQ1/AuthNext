@@ -1,0 +1,4 @@
+Commit 28: test: Agregar pruebas para rutas protegidas
+Fecha: 11/13/2025 09:54:53
+---
+
