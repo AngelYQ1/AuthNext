@@ -1,0 +1,4 @@
+Commit 25: docs: Agregar documentacion de autenticacion
+Fecha: 11/13/2025 09:54:51
+---
+
